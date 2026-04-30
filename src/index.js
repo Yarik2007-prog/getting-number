@@ -3,7 +3,7 @@
 function getExpression(num) {
     if (num === 1) return 1;
 
-    if (num < 1) return null;
+    if (num < 1 || typeof num !== 'number' || Number.isNaN(num)) return null;
 
     if (num % 3 === 0) {
         let result = getExpression(num / 3);
